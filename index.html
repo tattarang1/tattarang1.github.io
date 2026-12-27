@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Totsawat Attarang — mechanical engineering portfolio, projects and professional experience in Perth, Western Australia.">
+  <meta name="theme-color" content="#fbfaf8">
+  <title>Totsawat Attarang | Mechanical Engineering</title>
+  <style>
+    :root{--paper:#fbfaf8;--white:#fff;--ink:#23272b;--muted:#646b70;--line:#e1e4e1;--accent:#206769;--accent-dark:#164e51;--soft:#edf4f1;--max:960px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.78 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:var(--accent);text-decoration:none;text-underline-offset:4px}a:hover{text-decoration:underline}a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:5px;border-radius:2px}
+    .skip{position:absolute;top:-100px;left:12px;background:var(--white);padding:12px;z-index:10}.skip:focus{top:12px}
+    .site-header{position:sticky;top:0;z-index:5;background:rgba(251,250,248,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+    .header-inner{max-width:var(--max);margin:auto;padding:16px 28px;display:flex;justify-content:space-between;align-items:center;gap:24px}
+    .brand{font-size:17px;font-weight:700;letter-spacing:-.04em;color:var(--ink);white-space:nowrap}.brand span{color:var(--accent)}
+    nav{display:flex;flex-wrap:wrap;align-items:center;gap:24px;font-size:13px;font-weight:500}nav a{color:var(--muted)}nav a:hover,nav a[aria-current="location"]{color:var(--accent)}
+    main{max-width:var(--max);margin:auto;padding:68px 28px 50px}section{padding:42px 0;border-top:1px solid var(--line);scroll-margin-top:25px}
+    .intro{padding:0 0 48px;border-top:0;display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:54px;align-items:start}
+    h1,h2,h3,p{margin-top:0}h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(2.65rem,6vw,4.05rem);line-height:1.04;letter-spacing:-.055em;margin-bottom:14px}h1 strong{font-weight:700}
+    h2{font:400 2rem/1.2 Georgia,"Times New Roman",serif;letter-spacing:-.025em;margin:0 0 21px}h3{font-size:17.5px;line-height:1.45;margin:0 0 7px;letter-spacing:-.02em}
+    p{margin-bottom:16px}.subtitle{font-size:15px;font-weight:600;color:var(--accent);line-height:1.5;margin-bottom:22px}.muted{color:var(--muted)}
+    .intro-links{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;margin-top:22px;font-weight:600}
+    .portrait{width:100%;aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden;border:1px solid #d3e2db;background:linear-gradient(145deg,#e4ede7,#f0f3f0);color:var(--accent);border-radius:5px}
+    .portrait span{font:400 66px/1 Georgia,serif;letter-spacing:-.09em;transform:translateX(-4px)}.portrait img{width:100%;height:100%;object-fit:cover}
+    .profile-meta{font-size:13px;margin:12px 0 0;line-height:1.65;color:var(--muted)}.profile-meta strong{color:var(--ink);font-weight:600}
+    .section-lead{color:var(--muted);max-width:650px;margin-top:-8px;margin-bottom:25px;font-size:14px}
+    .projects{display:grid;gap:0}.project{display:grid;grid-template-columns:90px minmax(0,1fr);gap:20px;padding:24px 0;border-top:1px solid var(--line)}.project:first-child{border-top:0;padding-top:0}.project:last-child{padding-bottom:0}
+    .date{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums;padding-top:3px}.kicker{font-size:12px;letter-spacing:.04em;color:var(--accent);font-weight:600;margin:0 0 5px}
+    .project p{margin:0 0 12px}.tags{display:flex;flex-wrap:wrap;gap:7px;list-style:none;padding:0;margin:0 0 13px}.tags li{font-size:11.5px;line-height:1.6;padding:2px 8px;background:var(--soft);color:var(--accent-dark);border-radius:3px}
+    details{font-size:14px;margin-top:8px}summary{color:var(--accent);cursor:pointer;font-weight:600;width:fit-content;list-style-position:inside}summary:hover{text-decoration:underline}.detail-body{margin:14px 0 2px;padding:13px 0 0;border-top:1px solid var(--line)}.detail-body p{margin-bottom:10px}.detail-body ul{padding-left:19px;margin:8px 0 12px}.detail-body li{padding:3px 0}
+    .metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}.metric{background:var(--white);border:1px solid var(--line);padding:13px 13px 12px;border-radius:4px}.metric strong{font-size:23px;font-weight:650;color:var(--accent-dark);display:block;letter-spacing:-.05em;line-height:1.25}.metric span{font-size:11.5px;color:var(--muted);line-height:1.4;display:block;margin-top:5px}
+    .timeline{display:grid;gap:22px}.timeline-item{display:grid;grid-template-columns:90px minmax(0,1fr);gap:20px}.timeline-item p{margin:0;font-size:14px}.role{font-size:13px;color:var(--accent);margin-bottom:5px!important}
+    .skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px 32px}.skills-grid h3{font-size:15px;margin-bottom:5px}.skills-grid p{font-size:14px;color:var(--muted);margin-bottom:0}
+    .education{padding-top:32px;padding-bottom:32px}.education .timeline-item{margin-top:6px}
+    .site-footer{border-top:1px solid var(--line);font-size:13px;color:var(--muted)}.footer-inner{max-width:var(--max);margin:auto;padding:24px 28px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:680px){html{scroll-padding-top:120px}.header-inner{padding:12px 20px;align-items:flex-start;flex-direction:column;gap:9px}nav{gap:17px;font-size:12px}main{padding:42px 20px 30px}.intro{grid-template-columns:1fr;gap:24px;padding-bottom:35px}.profile{display:flex;align-items:center;gap:16px;grid-row:1}.portrait{width:88px;aspect-ratio:1/1;flex-shrink:0}.portrait span{font-size:34px}.profile-meta{margin:0}section{padding:31px 0}h2{font-size:1.72rem}.project,.timeline-item{grid-template-columns:1fr;gap:5px}.date{padding:0}.project{padding:19px 0}.metric-grid{gap:7px}.metric{padding:10px 9px}.metric strong{font-size:19px}.skills-grid{grid-template-columns:1fr;gap:15px}.footer-inner{padding:18px 20px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{.site-header,.intro-links,.site-footer,summary{display:none}main{padding:0}.intro{padding-bottom:20px}section{padding:20px 0;break-inside:avoid}body{background:#fff}.detail-body{display:block}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#about" aria-label="Totsawat Attarang — home">Totsawat <span>Attarang</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="intro" id="about" aria-labelledby="name">
+      <div>
+        <h1 id="name"><strong>Totsawat</strong> Attarang</h1>
+        <p class="subtitle">Mechanical Engineering (Honours) · Perth, Western Australia</p>
+        <p>I have completed a Bachelor of Engineering (Honours) in Mechanical Engineering at the University of Western Australia, with interests in mine water systems, industrial automation, mechanical design and applied engineering research.</p>
+        <p>My experience spans CAD, design for manufacture, mechanical analysis and experimental research. I enjoy developing practical engineering solutions that connect modelling, controls, fabrication and real operating conditions.</p>
+        <p>Outside engineering, I train in sprint athletics.</p>
+        <div class="intro-links"><a href="#projects">Explore my projects →</a><a href="#experience">Engineering experience →</a></div>
+      </div>
+      <aside class="profile" aria-label="Profile">
+        <!-- Replace the initials below with: <img src="assets/profile.jpg" alt="Portrait of Totsawat Attarang"> -->
+        <div class="portrait" aria-label="Totsawat Attarang initials"><span>TA</span></div>
+        <p class="profile-meta"><strong>Mechanical engineering</strong><br>The University of Western Australia<br>Perth, Australia</p>
+      </aside>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Selected projects</h2>
+      <p class="section-lead">Engineering design, simulation and research. Expand each project for the methodology, outcomes and limitations.</p>
+      <div class="projects">
+        <article class="project">
+          <div class="date">2026</div>
+          <div>
+            <p class="kicker">Control systems · Representative modelling study</p>
+            <h3>Fault-tolerant predictive control for mine water systems</h3>
+            <p>Developed a dynamic model of a representative Pilbara mine water transfer network to evaluate economic model predictive control, instrumentation fault detection and pump scheduling.</p>
+            <ul class="tags"><li>Dynamic modelling</li><li>Control systems</li><li>Hydraulics</li><li>Optimisation</li></ul>
+            <details><summary>Project details</summary><div class="detail-body">
+              <p>The model represents two 90 kW pumps feeding a process water tank through a 6 km DN350 rising main with 38 m of static lift. Trigger-level, PI and economic predictive controllers were compared using repeatable simulations.</p>
+              <div class="metric-grid"><div class="metric"><strong>11.7%</strong><span>Simulated electricity cost saving vs PI</span></div><div class="metric"><strong>8.0%</strong><span>Simulated emissions reduction vs PI</span></div><div class="metric"><strong>0.19%</strong><span>Reported numerical agreement within</span></div></div>
+              <ul><li>Evaluated pump selection and flow setpoints using mixed-integer linear programming.</li><li>Investigated sensor drift, frozen measurements and pipeline leakage using fault detection and virtual level estimation.</li><li>Assessed hydraulic transients and preliminary surge protection requirements.</li></ul>
+              <p class="muted">Results are simulation-based, using representative assumptions rather than actual operating data; site calibration and physical validation are required. No industry affiliation is implied.</p>
+            </div></details>
+          </div>
+        </article>
+        <article class="project">
+          <div class="date">2026</div>
+          <div>
+            <p class="kicker">Industry design · United Exports (OzBlu)</p>
+            <h3>Ruggedised electronics enclosure for an autonomous agricultural rover</h3>
+            <p>Worked with a six-engineer team to develop a rugged computing and power platform for a Burro agricultural rover, integrating communications, sensing, power distribution and environmental protection.</p>
+            <ul class="tags"><li>CAD</li><li>Thermal / CFD</li><li>Mechanical design</li><li>DFM</li></ul>
+            <details><summary>Project details</summary><div class="detail-body">
+              <p>The design incorporated a powder-coated galvanised steel enclosure, NVIDIA Jetson AGX Orin computing, Starlink Mini connectivity and a fused electrical distribution architecture.</p>
+              <div class="metric-grid"><div class="metric"><strong>IP55</strong><span>Design target</span></div><div class="metric"><strong>45°C</strong><span>Simulated design ambient</span></div><div class="metric"><strong>59.8°C</strong><span>Predicted peak component temperature</span></div></div>
+              <ul><li>Evaluated thermal management and forced cross-flow cooling.</li><li>Reviewed vibration isolation, sealing, fastening, cable sizing and assembly constraints.</li><li>Prepared design documentation, fabrication drawings, bill of materials and verification planning.</li></ul>
+              <p class="muted">Reported temperatures are simulation predictions; environmental protection and thermal performance require physical verification.</p>
+            </div></details>
+          </div>
+        </article>
+        <article class="project">
+          <div class="date">2026</div>
+          <div>
+            <p class="kicker">Honours research · University of Western Australia</p>
+            <h3>3D-printed self-sensing cementitious composites</h3>
+            <p>Investigated the influence of carbon fibre content and elevated temperature on the mechanical and electrical behaviour of 3D-printed cementitious materials under cyclic loading.</p>
+            <ul class="tags"><li>Materials research</li><li>Experimental testing</li><li>Data analysis</li><li>3D printing</li></ul>
+            <details><summary>Project details</summary><div class="detail-body">
+              <p>Under the supervision of Professor Farhad Aslani, I conducted an experimental programme encompassing mix design, specimen fabrication, thermal exposure and flexural, compressive and electrical testing.</p>
+              <div class="metric-grid"><div class="metric"><strong>60</strong><span>Experimental specimens</span></div><div class="metric"><strong>62%</strong><span>Flexural strength increase at 0.5 wt% carbon fibre</span></div><div class="metric"><strong>37k+</strong><span>Recorded data points processed</span></div></div>
+              <ul><li>Evaluated carbon fibre additions at 0%, 0.25% and 0.5% by mass, including elevated-temperature exposure up to 600°C.</li><li>Observed baseline electrical resistance reduce from about 14.7 kΩ to 8.9 Ω at 0.5 wt% carbon fibre.</li><li>Developed a data processing workflow for outlier filtering, time alignment and drift correction.</li></ul>
+            </div></details>
+          </div>
+        </article>
+        <article class="project">
+          <div class="date">2026</div>
+          <div>
+            <p class="kicker">Mechanical design · University coursework</p>
+            <h3>Multi-stage reduction gearbox and shaft design</h3>
+            <p>Designed and assessed a mechanical transmission using planetary and spur gear stages, with associated shaft sizing, deflection checks and rolling-element bearing selection.</p>
+            <ul class="tags"><li>Machine design</li><li>Stress analysis</li><li>Bearings</li><li>Power transmission</li></ul>
+            <details><summary>Project details</summary><div class="detail-body"><p>Calculated gear forces and shaft bending/torsion, assessed equivalent stress against material strength, estimated deflections and selected bearings against required service life.</p><p class="muted">Academic design study; not a manufactured or field-validated system.</p></div></details>
+          </div>
+        </article>
+        <article class="project">
+          <div class="date">2024–</div>
+          <div>
+            <p class="kicker">Software development · Personal project</p>
+            <h3>Studi Mate</h3>
+            <p>Led development of a SwiftUI study application deployed on the App Store in Australia and New Zealand.</p>
+            <ul class="tags"><li>SwiftUI</li><li>iOS development</li><li>Product development</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Engineering experience</h2>
+      <div class="timeline">
+        <article class="timeline-item"><div class="date">2024–Present</div><div><h3>Precision Perth Engineering</h3><p class="role">Student Mechanical Engineer</p><p>Mechanical design, manufacturability assessment, CAD modelling and drafting, stress analysis and CNC program review across mining, automation and custom manufacturing work.</p></div></article>
+        <article class="timeline-item"><div class="date">2023–2024</div><div><h3>JB Precise Engineering</h3><p class="role">Draftsperson</p><p>Produced technical drawings, reviewed tolerances and supported design verification against fabrication and machining constraints.</p></div></article>
+        <article class="timeline-item"><div class="date">2023–2024</div><div><h3>AIESEC at UWA</h3><p class="role">Business Development Manager</p><p>Supported industry engagement, partnerships and networking events with engineering and finance organisations.</p></div></article>
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Technical skills</h2>
+      <div class="skills-grid">
+        <div><h3>Mechanical design</h3><p>SolidWorks, Fusion 360, AutoCAD, GD&amp;T, design for manufacture, sheet-metal and fabrication drawings.</p></div>
+        <div><h3>Modelling &amp; analysis</h3><p>FEA, modal analysis, thermal simulation, stress calculations, MATLAB, Python and statistical analysis.</p></div>
+        <div><h3>Control &amp; automation</h3><p>Dynamic system modelling, feedback control, Simulink, predictive control, SCADA concepts and fault detection.</p></div>
+        <div><h3>Manufacturing &amp; delivery</h3><p>CNC program review, machining, bill of materials, technical reporting, scheduling and engineering risk assessment.</p></div>
+      </div>
+    </section>
+    <section class="education" id="education" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education &amp; professional development</h2>
+      <div class="timeline">
+        <article class="timeline-item"><div class="date">2021–2026</div><div><h3>The University of Western Australia</h3><p class="role">Bachelor of Engineering (Honours) — Mechanical Engineering</p><p>Degree requirements completed in 2026. Coursework and projects spanning mechanical design, materials, manufacturing, control systems and engineering research.</p></div></article>
+        <article class="timeline-item"><div class="date">Additional</div><div><h3>Professional development</h3><p>Industrial monitoring and SCADA (Ignition), system modelling and control (MathWorks), pump hydraulics (Grundfos Ecademy), and project management.</p></div></article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><span>© 2026 Totsawat Attarang</span><a href="#about">Back to top ↑</a></div></footer>
+  <script>
+    const links = Array.from(document.querySelectorAll('nav a'));
+    const sections = links.map(a => document.querySelector(a.getAttribute('href')));
+    function updateNav(){
+      let active = sections[0];
+      sections.forEach(section=>{if(section.getBoundingClientRect().top<=150)active=section});
+      if(window.innerHeight + window.scrollY >= document.documentElement.scrollHeight-4)active=sections[sections.length-1];
+      links.forEach(a => {if(a.getAttribute('href')==='#'+active.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+    }
+    window.addEventListener('scroll',updateNav,{passive:true}); window.addEventListener('load',updateNav); updateNav();
+  </script>
+</body>
+</html>
